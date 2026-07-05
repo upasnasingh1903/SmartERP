@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ledger Management | SmartERP</title>
+
+<link rel="stylesheet" href="css/ledger.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Ledger Management</h1>
+
+<button id="addLedgerBtn">
+<i class="fa-solid fa-plus"></i>
+Create Ledger
+</button>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchLedger"
+placeholder="Search Ledger...">
+
+</div>
+
+<form id="ledgerForm" class="ledger-form">
+
+<input
+type="text"
+id="ledgerName"
+placeholder="Ledger Name"
+required>
+
+<select id="ledgerGroup" required>
+
+<option value="">Select Group</option>
+
+<option>Sundry Debtors</option>
+
+<option>Sundry Creditors</option>
+
+<option>Cash-in-Hand</option>
+
+<option>Bank Accounts</option>
+
+<option>Sales Account</option>
+
+<option>Purchase Account</option>
+
+<option>Direct Expenses</option>
+
+<option>Indirect Expenses</option>
+
+<option>Direct Income</option>
+
+<option>Indirect Income</option>
+
+<option>Duties & Taxes</option>
+
+<option>Capital Account</option>
+
+</select>
+
+<input
+type="number"
+id="openingBalance"
+placeholder="Opening Balance">
+
+<select id="balanceType">
+
+<option>Dr</option>
+
+<option>Cr</option>
+
+</select>
+
+<input
+type="text"
+id="gstNumber"
+placeholder="GST Number">
+
+<input
+type="text"
+id="phone"
+placeholder="Phone Number">
+
+<input
+type="email"
+id="email"
+placeholder="Email">
+
+<textarea
+id="address"
+placeholder="Address"></textarea>
+
+<button type="submit">
+
+Save Ledger
+
+</button>
+
+</form>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Ledger</th>
+
+<th>Group</th>
+
+<th>Balance</th>
+
+<th>GST</th>
+
+<th>Phone</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="ledgerTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="js/ledger.js"></script>
+
+</body>
+</html>

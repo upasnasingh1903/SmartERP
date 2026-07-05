@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Management | SmartERP</title>
+
+<link rel="stylesheet" href="css/users.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>User Management</h1>
+
+<button id="showForm">
+<i class="fa-solid fa-user-plus"></i>
+Add User
+</button>
+
+</div>
+
+<input
+type="text"
+id="search"
+placeholder="Search User">
+
+<form id="userForm" class="form">
+
+<input
+type="text"
+id="fullName"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email"
+required>
+
+<input
+type="text"
+id="username"
+placeholder="Username"
+required>
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+<select id="role">
+
+<option>Administrator</option>
+
+<option>Accountant</option>
+
+<option>Sales Executive</option>
+
+<option>Purchase Manager</option>
+
+<option>Store Manager</option>
+
+</select>
+
+<select id="status">
+
+<option>Active</option>
+
+<option>Inactive</option>
+
+</select>
+
+<button type="submit">
+
+Save User
+
+</button>
+
+</form>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Username</th>
+
+<th>Email</th>
+
+<th>Role</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="userTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="js/users.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Item Master | SmartERP</title>
+
+<link rel="stylesheet" href="css/items.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Item / Stock Master</h1>
+
+<button id="addItemBtn">
+<i class="fa-solid fa-plus"></i>
+New Item
+</button>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchItem"
+placeholder="Search Item Name, SKU or Barcode">
+
+</div>
+
+<form id="itemForm" class="item-form">
+
+<input type="text" id="itemName" placeholder="Item Name" required>
+
+<input type="text" id="itemCode" placeholder="SKU / Item Code" required>
+
+<input type="text" id="barcode" placeholder="Barcode">
+
+<input type="text" id="hsn" placeholder="HSN Code">
+
+<select id="category">
+
+<option>Electronics</option>
+
+<option>Medicine</option>
+
+<option>Grocery</option>
+
+<option>Clothing</option>
+
+<option>Stationery</option>
+
+<option>Other</option>
+
+</select>
+
+<select id="unit">
+
+<option>PCS</option>
+
+<option>BOX</option>
+
+<option>KG</option>
+
+<option>Litre</option>
+
+<option>Meter</option>
+
+</select>
+
+<input type="number" id="purchasePrice" placeholder="Purchase Price">
+
+<input type="number" id="sellingPrice" placeholder="Selling Price">
+
+<select id="gst">
+
+<option>0%</option>
+
+<option>5%</option>
+
+<option>12%</option>
+
+<option>18%</option>
+
+<option>28%</option>
+
+</select>
+
+<input type="number" id="openingStock" placeholder="Opening Stock">
+
+<input type="number" id="reorderLevel" placeholder="Reorder Level">
+
+<textarea id="description"
+placeholder="Description"></textarea>
+
+<button type="submit">
+
+Save Item
+
+</button>
+
+</form>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Item</th>
+
+<th>SKU</th>
+
+<th>Category</th>
+
+<th>Unit</th>
+
+<th>Stock</th>
+
+<th>Sale Price</th>
+
+<th>GST</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="itemTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="js/items.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartERP Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+<h2>SmartERP</h2>
+</div>
+
+<ul>
+
+<li class="active">
+<a href="dashboard.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="customer.html">
+<i class="fa-solid fa-users"></i>
+Customers
+</a>
+</li>
+
+<li>
+<a href="supplier.html">
+<i class="fa-solid fa-truck"></i>
+Suppliers
+</a>
+</li>
+
+<li>
+<a href="ledger.html">
+<i class="fa-solid fa-book"></i>
+Ledger
+</a>
+</li>
+
+<li>
+<a href="items.html">
+<i class="fa-solid fa-box"></i>
+Items
+</a>
+</li>
+
+<li>
+<a href="sales.html">
+<i class="fa-solid fa-cart-shopping"></i>
+Sales
+</a>
+</li>
+
+<li>
+<a href="purchase.html">
+<i class="fa-solid fa-cart-arrow-down"></i>
+Purchase
+</a>
+</li>
+
+<li>
+<a href="reports.html">
+<i class="fa-solid fa-chart-column"></i>
+Reports
+</a>
+</li>
+
+<li>
+<a href="settings.html">
+<i class="fa-solid fa-gear"></i>
+Settings
+</a>
+</li>
+
+<li>
+<a href="index.html">
+<i class="fa-solid fa-right-from-bracket"></i>
+Logout
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<!-- Header -->
+
+<header>
+
+<div class="title">
+
+<h1>Dashboard</h1>
+
+<p>Welcome back, Admin 👋</p>
+
+</div>
+
+<div class="profile">
+
+<i class="fa-solid fa-bell"></i>
+
+<img src="https://i.pravatar.cc/45" alt="profile">
+
+</div>
+
+</header>
+
+<!-- Cards -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-indian-rupee-sign"></i>
+
+<h3>₹2,45,000</h3>
+
+<p>Total Sales</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-cart-arrow-down"></i>
+
+<h3>₹1,65,000</h3>
+
+<p>Total Purchase</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>156</h3>
+
+<p>Customers</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-box"></i>
+
+<h3>845</h3>
+
+<p>Items</p>
+
+</div>
+
+</section>
+
+<!-- Recent Transactions -->
+
+<section class="table-section">
+
+<h2>Recent Transactions</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Invoice</th>
+
+<th>Customer</th>
+
+<th>Amount</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>INV-1001</td>
+
+<td>Rahul Sharma</td>
+
+<td>₹4,500</td>
+
+<td><span class="paid">Paid</span></td>
+
+</tr>
+
+<tr>
+
+<td>INV-1002</td>
+
+<td>Aman Singh</td>
+
+<td>₹12,800</td>
+
+<td><span class="pending">Pending</span></td>
+
+</tr>
+
+<tr>
+
+<td>INV-1003</td>
+
+<td>Priya Gupta</td>
+
+<td>₹8,900</td>
+
+<td><span class="paid">Paid</span></td>
+
+</tr>
+
+<tr>
+
+<td>INV-1004</td>
+
+<td>Rohit Kumar</td>
+
+<td>₹2,750</td>
+
+<td><span class="pending">Pending</span></td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

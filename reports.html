@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reports | SmartERP</title>
+
+<link rel="stylesheet" href="css/reports.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Business Reports</h1>
+
+<div>
+
+<button onclick="window.print()">
+<i class="fa fa-print"></i>
+Print
+</button>
+
+<button id="exportCSV">
+<i class="fa fa-file-csv"></i>
+Export CSV
+</button>
+
+</div>
+
+</div>
+
+<div class="filters">
+
+<div>
+
+<label>From</label>
+
+<input type="date" id="fromDate">
+
+</div>
+
+<div>
+
+<label>To</label>
+
+<input type="date" id="toDate">
+
+</div>
+
+<div>
+
+<label>Report Type</label>
+
+<select id="reportType">
+
+<option value="sales">Sales Report</option>
+
+<option value="purchase">Purchase Report</option>
+
+<option value="customer">Customer Report</option>
+
+<option value="supplier">Supplier Report</option>
+
+<option value="ledger">Ledger Report</option>
+
+<option value="stock">Stock Report</option>
+
+</select>
+
+</div>
+
+<div>
+
+<button id="generateReport">
+
+Generate Report
+
+</button>
+
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Total Sales</h3>
+
+<h2 id="salesTotal">₹ 0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Total Purchase</h3>
+
+<h2 id="purchaseTotal">₹ 0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Total Customers</h3>
+
+<h2 id="customerCount">0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Total Stock Items</h3>
+
+<h2 id="stockCount">0</h2>
+
+</div>
+
+</div>
+
+<div class="table-box">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Type</th>
+
+<th>Date</th>
+
+<th>Amount</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="reportTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="js/reports.js"></script>
+
+</body>
+
+</html>

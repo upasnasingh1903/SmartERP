@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suppliers | SmartERP</title>
+
+<link rel="stylesheet" href="css/supplier.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Supplier Management</h1>
+
+<button id="showForm">
+<i class="fa-solid fa-plus"></i>
+Add Supplier
+</button>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search Supplier">
+
+</div>
+
+<form id="supplierForm" class="form">
+
+<input type="text" id="name" placeholder="Supplier Name" required>
+
+<input type="text" id="contact" placeholder="Contact Person">
+
+<input type="text" id="phone" placeholder="Phone Number">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="text" id="gst" placeholder="GST Number">
+
+<input type="text" id="pan" placeholder="PAN Number">
+
+<input type="text" id="city" placeholder="City">
+
+<input type="text" id="state" placeholder="State">
+
+<input type="number" id="balance" placeholder="Opening Balance">
+
+<textarea id="address"
+placeholder="Address"></textarea>
+
+<button type="submit">
+
+Save Supplier
+
+</button>
+
+</form>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Contact</th>
+
+<th>Phone</th>
+
+<th>GST</th>
+
+<th>City</th>
+
+<th>Balance</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="supplierTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="js/supplier.js"></script>
+
+</body>
+</html>

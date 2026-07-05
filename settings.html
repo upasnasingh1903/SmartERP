@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Settings | SmartERP</title>
+
+<link rel="stylesheet" href="css/settings.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Settings</h1>
+
+<button id="saveSettings">
+<i class="fa-solid fa-floppy-disk"></i>
+Save Settings
+</button>
+
+</div>
+
+<div class="tabs">
+
+<button class="tab active" onclick="showTab('company')">
+Company
+</button>
+
+<button class="tab" onclick="showTab('gst')">
+GST
+</button>
+
+<button class="tab" onclick="showTab('financial')">
+Financial Year
+</button>
+
+<button class="tab" onclick="showTab('user')">
+Users
+</button>
+
+</div>
+
+<!-- Company -->
+
+<div id="company" class="content active">
+
+<h2>Company Details</h2>
+
+<input type="text" id="companyName" placeholder="Company Name">
+
+<input type="text" id="ownerName" placeholder="Owner Name">
+
+<input type="text" id="phone" placeholder="Phone Number">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="text" id="website" placeholder="Website">
+
+<textarea id="address"
+placeholder="Company Address"></textarea>
+
+</div>
+
+<!-- GST -->
+
+<div id="gst" class="content">
+
+<h2>GST Details</h2>
+
+<input type="text" id="gstNo" placeholder="GST Number">
+
+<input type="text" id="panNo" placeholder="PAN Number">
+
+<select id="gstType">
+
+<option>Regular</option>
+
+<option>Composition</option>
+
+<option>Unregistered</option>
+
+</select>
+
+</div>
+
+<!-- Financial -->
+
+<div id="financial" class="content">
+
+<h2>Financial Year</h2>
+
+<input type="date" id="startDate">
+
+<input type="date" id="endDate">
+
+<select id="currency">
+
+<option>INR ₹</option>
+
+<option>USD $</option>
+
+<option>EUR €</option>
+
+</select>
+
+</div>
+
+<!-- User -->
+
+<div id="user" class="content">
+
+<h2>User Preferences</h2>
+
+<label>
+
+<input type="checkbox" id="darkMode">
+
+Enable Dark Mode
+
+</label>
+
+<label>
+
+<input type="checkbox" id="notifications">
+
+Enable Notifications
+
+</label>
+
+<label>
+
+<input type="checkbox" id="keyboard">
+
+Enable Keyboard Shortcuts
+
+</label>
+
+</div>
+
+</div>
+
+<script src="js/settings.js"></script>
+
+</body>
+</html>

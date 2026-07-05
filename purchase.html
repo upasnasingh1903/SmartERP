@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Purchase Entry | SmartERP</title>
+
+<link rel="stylesheet"
+href="css/purchase.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Purchase Entry</h1>
+
+<div>
+
+<button id="newPurchase">
+<i class="fa fa-plus"></i>
+New Purchase
+</button>
+
+<button id="printPurchase">
+<i class="fa fa-print"></i>
+Print
+</button>
+
+</div>
+
+</div>
+
+<div class="purchase-box">
+
+<div class="row">
+
+<div>
+
+<label>Purchase No.</label>
+
+<input
+type="text"
+id="purchaseNo"
+readonly>
+
+</div>
+
+<div>
+
+<label>Date</label>
+
+<input
+type="date"
+id="purchaseDate">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div>
+
+<label>Supplier</label>
+
+<select id="supplierList">
+
+<option>Select Supplier</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Payment Mode</label>
+
+<select>
+
+<option>Cash</option>
+
+<option>UPI</option>
+
+<option>Bank</option>
+
+<option>Credit</option>
+
+</select>
+
+</div>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Item</th>
+
+<th>Qty</th>
+
+<th>Purchase Price</th>
+
+<th>GST%</th>
+
+<th>Total</th>
+
+<th></th>
+
+</tr>
+
+</thead>
+
+<tbody id="purchaseBody">
+
+</tbody>
+
+</table>
+
+<button id="addItem">
+
++ Add Item
+
+</button>
+
+<div class="summary">
+
+<h3>Subtotal ₹ <span id="subtotal">0</span></h3>
+
+<h3>GST ₹ <span id="gstAmount">0</span></h3>
+
+<h2>Grand Total ₹ <span id="grandTotal">0</span></h2>
+
+</div>
+
+<button id="savePurchase">
+
+Save Purchase
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/purchase.js"></script>
+
+</body>
+</html>
